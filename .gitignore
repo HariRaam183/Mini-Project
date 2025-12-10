@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# VSCode
+.vscode/
+
+# Byte-compiled / SQLite / Mac
+*.sqlite3
+*.db
+.DS_Store
+
+# Logs
+*.log
+
+# Data
+*.csv
+
+# Others
+.idea/
+coverage/
+
+# Ignore local runtime files
+*.pyc
+
+# Don't ignore README and scripts
+!README.md
+!publish_to_github.ps1
